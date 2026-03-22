@@ -1,0 +1,19 @@
+.Header {
+    width: 100%;
+    margin-top: 12px;
+}
+.Header__container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px;
+    max-width: 360px;
+    margin: 0 auto;
+}
+.Header__Logo{
+    max-width: 87px;
+    background: black;
+}
+.Header__profileIMG{
+    border-radius: 24px;
+}

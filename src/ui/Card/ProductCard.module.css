@@ -1,0 +1,44 @@
+.card {
+  flex: 0 0 234px;
+  height: 285px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.card__image_wrapper {
+  width: 100%;
+  height: 100%;
+}
+
+.card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card__content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 12px 12px 17px;
+  color: white;  
+}
+.card__title {
+  margin: 0 0 4px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.card__subtitle {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+}
+
+.card__price {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}

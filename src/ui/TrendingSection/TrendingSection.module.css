@@ -1,0 +1,30 @@
+.section {
+  width: 100%;
+}
+
+.section__title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+  margin: 32px 0 16px 0px;
+}
+
+.section__scroll_container {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none; 
+  -ms-overflow-style: none;
+  scroll-behavior: smooth;
+}
+
+.section__scroll_container::-webkit-scrollbar {
+  display: none; 
+}
+
+.section__cards {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+  padding-right: 16px;
+}
